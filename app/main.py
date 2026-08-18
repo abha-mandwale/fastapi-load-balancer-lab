@@ -20,5 +20,5 @@ async def root():
 	return {
 		"message": "FastAPI Load Balancer Lab",
 		"hostname": socket.gethostname(),
-		"process_id": os.getpid()
+		"process_id": os.getpid() 
 	}
